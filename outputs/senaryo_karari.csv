@@ -1,0 +1,3 @@
+﻿senaryo,hedef,secilen_esik,test_precision,test_recall,test_FP,test_FN,esik_0.5_FP,esik_0.5_FN,gerekce
+Hastalık taraması,recall >= 0.95,0.2,0.836,0.962,10,2,5,4,"Hastayı kaçırmak (FN), sağlam kişiye ek tetkik yapmaktan (FP) daha ağır bir hatadır."
+Spam filtresi,precision >= 0.95,0.8,0.946,0.821,14,54,28,16,"Önemli bir e-postanın spam'e düşmesi (FP), bir spam'in gelen kutusuna sızmasından (FN) daha kötüdür."
